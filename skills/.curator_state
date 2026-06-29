@@ -1,0 +1,9 @@
+{
+  "last_report_path": "/data/data/com.termux/files/home/.hermes/logs/curator/20260624-083811",
+  "last_run_at": "2026-06-24T08:38:11.853066+00:00",
+  "last_run_duration_seconds": 6.496707,
+  "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
+  "last_run_summary_shown_at": "2026-06-17T07:55:15.634850+00:00",
+  "paused": false,
+  "run_count": 1
+}
